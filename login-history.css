@@ -1,0 +1,7 @@
+.history tr.blocked td { color:var(--danger); }
+@media (max-width:640px) {
+  .history thead { display:none; }
+  .history tr { display:block; border-bottom:1px solid var(--line); padding:8px 0; }
+  .history td { display:flex; justify-content:space-between; gap:12px; border:0; padding:3px 0; text-align:right; overflow-wrap:anywhere; }
+  .history td::before { content:attr(data-label); font-weight:600; color:var(--muted); text-align:left; }
+}
